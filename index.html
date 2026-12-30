@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dial OS&amp;D | Freight exception reporting by phone</title>
+<meta name="description" content="Dial OS&amp;D is a phone line for truck drivers to report freight overages, shortages and damage before leaving the dock.">
+<style>
+  :root{--navy:#14263d;--gold:#ffc857;--ink:#1c2530;--bg:#f5f7fa;--line:#e2e7ee}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  nav{background:var(--navy);border-bottom:1px solid #27405f}
+  nav .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;gap:10px;align-items:center;color:#fff;font-weight:700;font-size:1.15rem}
+  nav a{color:#cdd8e8;text-decoration:none;margin-right:16px;font-size:.95rem}
+  header{background:var(--navy);color:#fff;text-align:center;padding:56px 0 64px}
+  h1{margin:0 0 8px;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.2}
+  header p{margin:8px auto 24px;max-width:560px;color:#cdd8e8}
+  .call{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;padding:14px 26px;border-radius:8px;text-decoration:none}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  h2{margin:0 0 14px;font-size:1.35rem;color:var(--navy)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:8px;padding:16px}
+  .card h3{margin:0 0 6px;font-size:1.05rem}
+  .card p{margin:0}
+  blockquote{margin:12px 0;padding:14px 16px;background:#fff;border-left:4px solid var(--navy)}
+  footer{padding:28px 0 40px;font-size:.9rem;color:#5b6777}
+  a{color:#1d4f91}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#ffc857"/><path d="M8 10h14v11H8z M8 14h14 M15 10v4" fill="none" stroke="#14263d" stroke-width="2"/></svg>
+      Dial OS&amp;D
+    </div>
+    <div><a href="#services">Services</a><a href="#how">How it works</a><a href="#sms">Text messages</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+<header>
+  <div class="wrap">
+    <h1>Report it before you pull off the dock.</h1>
+    <p>A phone line where truck drivers report freight overages, shortages and damage, and get an exception number on the spot.</p>
+    <a class="call" href="tel:+18333667263">Driver hotline: 1 (833) 366-7263</a>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>About Dial OS&amp;D</h2>
+    <p>Dial OS&amp;D is a freight exception reporting service being developed for small carriers, operated as a sole proprietorship in Las Vegas, Nevada. It is currently in its demonstration stage: the companies, drivers and shipments in the demo are fictional.</p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Exception intake by phone</h3><p>A voice agent takes the report in a normal conversation. No app or login for the driver.</p></div>
+      <div class="card"><h3>Delivery check</h3><p>Reported counts are compared with the delivery record, and differences are flagged while the driver is still on site.</p></div>
+      <div class="card"><h3>Records and notices</h3><p>Each report gets an exception number and a log entry for the carrier's OS&amp;D team, with an optional text confirmation to the receiver.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol>
+      <li>The driver calls and gives a driver number and tracking or PRO number.</li>
+      <li>The agent confirms the delivery details.</li>
+      <li>The driver describes the overage, shortage or damage.</li>
+      <li>The agent files the report and reads back the exception number.</li>
+    </ol>
+  </section>
+
+  <section id="sms">
+    <h2>How text message consent works</h2>
+    <p>A text is sent only if the receiver asks for one. During the call, the agent asks the driver:</p>
+    <blockquote>"Does the receiver want a text confirmation from Dial OS&amp;D? Let them know message and data rates may apply and they can reply STOP."</blockquote>
+    <p>A receiver who wants the text says so and gives the driver a mobile number to receive it. Providing the number is the receiver's agreement. The driver relays it to Dial OS&amp;D during the call.</p>
+    <p>If the receiver does not agree or give a number, no text is sent. Consent is not required to report an exception or to receive freight.</p>
+    <h3>Sample message</h3>
+    <blockquote>Dial OS&amp;D: Exception EX-10001 filed for shipment 48213 (shortage). Keep this number for reference. Reply STOP to opt out.</blockquote>
+    <h3>SMS terms</h3>
+    <ul>
+      <li>One message per exception. No marketing messages.</li>
+      <li>Message and data rates may apply.</li>
+      <li>Reply STOP to opt out. For help, email <a href="mailto:ebotbeatup@gmail.com">ebotbeatup@gmail.com</a>.</li>
+      <li>Carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p><strong>What we collect:</strong> driver number, shipment details, the exception description, the receiver's name, the caller's phone number (stored masked) and, with consent, the receiver's mobile number.</p>
+    <p><strong>How we use it:</strong> to file the exception, notify the OS&amp;D team and send the requested text.</p>
+    <p><strong>Sharing:</strong> mobile numbers and text message consent are never sold or shared with third parties or affiliates for marketing. Information is shared only with the service providers needed to run the call and deliver the message.</p>
+    <p><strong>Deletion:</strong> email <a href="mailto:ebotbeatup@gmail.com">ebotbeatup@gmail.com</a> to have your information deleted.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Dial OS&amp;D, Las Vegas, Nevada<br>
+    Email: <a href="mailto:ebotbeatup@gmail.com">ebotbeatup@gmail.com</a></p>
+    <p>The toll-free number on this page is the automated driver hotline for filing exceptions. For questions or help, please email.</p>
+  </section>
+</main>
+<footer><div class="wrap">&copy; 2026 Dial OS&amp;D</div></footer>
+</body>
+</html>
